@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css" />
+    <title>Silvanos' Hideout</title>
+</head>
+<body>
+    <script src="scripts.js"></script>
+    <div class="window" style="height: 96dvh; margin: 1vh; display: block flex;">
+        <div class="title-bar">
+            <h1 class="title">Welcome to Silvanos' Hideout</h1>
+        </div>
+        <div class="separator"></div>
+        <div class="details-bar">
+            <ul role="menu-bar">
+                <li role="menu-item" tabindex="0" aria-haspopup="true" onclick="displayPane('about-me')">
+                    About Me
+                </li>
+                <li role="menu-item" tabindex="0" aria-haspopup="true">
+                    Socials
+                    <ul role="menu">
+                        <li role="menu-item">
+                            <a href="">LinkedIn</a>
+                        </li>
+                        <li role="menu-item">
+                            <a href="">GitHub</a>
+                        </li>
+                        <li role="menu-item">
+                            <a href="">X.com</a>
+                        </li>
+                    </ul>
+                </li>
+                <li role="menu-item" tabindex="0" aria-haspopup="true" onclick="displayPane('my-works')">
+                    My Works
+                </li>
+                <li role="menu-item" tabindex="0" aria-haspopup="true" onclick="displayPane('blog-home')">
+                    Blog
+                </li>
+            </ul>
+        </div>
+        <div class="window-pane" id="about-me" style="height: auto; overflow-y: auto;">
+            <h2>Hello there! This is SilvanosNelli!</h2>
+            <h1>
+                <ul>
+                    <li style="padding: 4px;">I'm a 21 year old taking too much interest in anything that can compute</li>
+                    <li style="padding: 4px;">Researches everything that piques my curiosity</li>
+                    <li style="padding: 4px;">Currently pursuing my Bachelor's Degree in Information Technology</li>
+                    <li style="padding: 4px;">Works with Web Development (Backend) and System Administration</li>
+                    <li style="padding: 4px;">Also certified for working with VR technologies</li>
+                    <li style="padding: 4px;">Looking forward to jump trains onto DevOps Engineering</li>
+                </ul>
+            </h1>
+            <br>
+            <h1>Due to my affinity for older designs and systems,
+                this site is made with resemblance to Apple's System OS
+                (credits to <a href="https://github.com/sakofchit/system.css">sakofchit</a> for the design elements). </h1>
+
+            <h1>
+                There are not many write-ups in here due to the private nature of many of my works
+                (some of them even likely to get me in trouble).
+            </h1>
+        </div>
+        <div class="window-pane" id="my-works" style="display: none;">
+            <h2>My Works</h2>
+            <h1>Contributions to CyberOS</h1>
+            <h1>
+                <ul>
+                    <li style="padding: 4px;">Contributions to translation efforts for Indian Regional Languages (Hindi, Malayalam)</li>
+                    <li style="padding: 4px;">Involvement in developing a basic media viewer adhering to our design principles</li>
+                    <li style="padding: 4px;">Extensive use of Qt Quick and C++</li>
+                </ul>
+            </h1>
+            <h1>Volunteering works</h1>
+            <h1>
+                <ul>
+                    <li style="padding: 4px;">Online assistance in diagnosing and recommending fixes for user's issues</li>
+                    <li style="padding: 4px;">Developing automated scripts to solve for complex issues</li>
+                    <li style="padding: 4px;">In person assistance in managing IT Infrastructure for a High School</li>
+                </ul>
+            </h1>
+
+            <h1>Reverse Engineering</h1>
+            <h1>
+                <ul>
+                    <li style="padding: 4px;">Redacted</li>
+                    <li style="padding: 4px;">Redacted</li>
+                </ul>
+            </h1>
+        </div>
+        <div class="window-pane" id="blog-home" style="display: none;">
+            <h2>No blog posts as of now :'(</h2>
+        </div>
+    </div>
+</body>
+</html>
